@@ -1,16 +1,21 @@
-# React + Vite
+# To-do
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ ## Criar algoritmo para escolher uma cor aleatória
+    - 3 números de 0 a 255
+    - converter de base 10 para base 16
 
-Currently, two official plugins are available:
+ ## Criar função para pegar a similaridade entre 2 cores
+    - módulo da diferença entre os valores R, G e B
+    - dividir os módulos por 255
+    - quanto menor o número mais semelhante
+    - recebe um valor entre 0 e 1
+    - converter as 3 notas em uma nota de 0 a 10, 
+    multiplicando cada nota por 10/3 e somando-as
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+ ## Criar o loop do jogo
+    - mostrar por alguns segundos a cor aleatória
+    - mostrar o ColorInput e o ColorSample da mesma cor
+    - depois que o usuário clicar em adivinhar,
+    chamar a função de similaridade para achar a nota
+    - mostrar a nota, juntamente com um botão de jogar novamente
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
