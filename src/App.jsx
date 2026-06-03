@@ -53,6 +53,8 @@ const App = () => {
 
       {showNota && (
         <>
+            <ColorSample color={color}/>
+            <ColorSample color={random}/>
           <h2>{nota}</h2>
           <button onClick={restartGame}>Jogar Novamente</button>
         </>
